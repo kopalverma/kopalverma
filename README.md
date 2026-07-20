@@ -1,5 +1,14 @@
-# 💫 About Me:
-## Short bio (for the GitHub profile field, ~160 char limit)<br><br>4th-year CSE @ VIT Bhopal | Building with GenAI, agentic systems, and full-stack | SIH 2023 finalist | kopalverma24@gmail.com<br><br>---<br><br>## Full About Me (for your profile README.md)<br><br>### Hi, I'm Kopal 👋<br><br>I'm a final-year CSE student at VIT Bhopal, and I spend most of my time building things at the intersection of generative AI, agentic systems, and full-stack development.<br><br>Right now I'm deep into a few projects:<br><br>- **PrepWise** — a voice-driven AI mock interview platform built with Next.js, Firebase, and Vapi, powered by Gemini<br>- **AI Trip Planner** — a LangGraph ReAct agent that plans trips end-to-end using Groq, with 8 API integrations for weather, places, and currency, deployed on Hugging Face Spaces<br>- **KumbhFlow** — a crowd intelligence platform for Simhastha Mahakumbh 2028, built with LangGraph, FastAPI, and React. Won 1st in Proposal Strategy and placed 9th overall at the Mahakumbh Innovation Hackathon<br><br>I was also part of the 6-person team that made it to the SIH 2023 Grand Finale (top 0.01%), and picked up 2nd Runner-Up at IDE Bootcamp 2024 (top 0.06%). I did a 5-month stint with MP Police Cyber Cell analyzing cybercrime data and running awareness workshops for 500+ students.<br><br>I like problems that force me to actually understand the system instead of stitching APIs together, and I'm currently prepping for placements while sharpening my DSA and applied ML.<br><br>📫 Reach me at kopalverma24@gmail.com
+Hi, I'm Kopal 👋
+
+Final-year CSE student at VIT Bhopal, building at the intersection of generative AI, agentic systems, and full-stack dev.
+
+PrepWise — voice-driven AI mock interview platform (Next.js, Firebase, Vapi, Gemini)
+AI Trip Planner — LangGraph ReAct agent for end-to-end trip planning (Groq, 8 APIs, deployed on HF Spaces)
+KumbhFlow — crowd intelligence platform for Simhastha Mahakumbh 2028 (LangGraph, FastAPI, React). 1st in Proposal Strategy, 9th overall at Mahakumbh Innovation Hackathon
+
+SIH 2023 Grand Finalist (top 0.01%) · IDE Bootcamp 2024 2nd Runner-Up (top 0.06%) · 5 months with MP Police Cyber Cell
+
+Currently prepping for placements, sharpening DSA and applied ML
 
 
 ## 🌐 Socials:
